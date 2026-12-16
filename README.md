@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Vishalkumar D 👋
 
-<!--
-**grvjvishal/grvjvishal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Automation Builder | Creator [@WorkflowTamizha](https://www.youtube.com/@WorkflowTamizha) | Mystery Author (A.K. Raman)
 
-Here are some ideas to get you started:
+## 🔗 Links
+- **Live Portfolio:** https://grvjvishal.github.io/
+- **YouTube (@WorkflowTamizha):** https://www.youtube.com/@WorkflowTamizha
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects & Focus
+- **A.K. Raman KDP Quality Gate** — Automated quality assurance and publishing workflow for KDP books.
+- **2-in-1 3D Interactive Portfolio** — Interactive 3D web experience, @WorkflowTamizha Free AI Prompts & A.K. Raman KDP Bookshelf.
+
+## 🛠️ Tech Stack
+- **Python**
+- **FFmpeg**
+- **Three.js**
