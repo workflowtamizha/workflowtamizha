@@ -27,6 +27,21 @@ Daily AI shortcut Tanglish-la: oru audience problem, oru ₹0 tool, 30 second-la
 | [kdp-book-quality-gate](https://github.com/workflowtamizha/kdp-book-quality-gate) | KDP EPUB/paperback quality validator |
 | [workflowtamizha.github.io](https://github.com/workflowtamizha/workflowtamizha.github.io) | This website — 3D portfolio, free prompts, auto-synced video feed |
 
+## 🏆 Achievements
+
+| Milestone | Count |
+|---|---|
+| 📅 100-day challenge | **DAY 19/100 complete** (2026-12-28) |
+| 🎬 Main videos posted (MV) | **13** |
+| ⚡ Short videos posted (SV) | **5** |
+| 🔬 Epdi Work Aagudhu episodes ready | **6** |
+| 📚 A.K. Raman KDP books live | **11** |
+| 📱 Free apps | **5** |
+| 🗂️ GitHub repos | **11** |
+| 🌐 Website | [workflowtamizha.github.io](https://workflowtamizha.github.io/) live, auto-sync every 6 hours |
+
+Full list: [ACHIEVEMENTS.md](ACHIEVEMENTS.md) — updated as milestones land.
+
 ## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
