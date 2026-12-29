@@ -1,21 +1,46 @@
 # Workflow Tamizha 👋
-by Vishalkumar D
 
-AI Automation Builder | Creator [@WorkflowTamizha](https://www.youtube.com/@WorkflowTamizha) | Mystery Author (A.K. Raman)
+**Tanglish Creator OS — Problem → ₹0 Tool → 30 sec Result → Checklist**
 
-## 🔗 Links
-- **Live Portfolio:** https://workflowtamizha.github.io/
-- **Free Prompts:** https://workflowtamizha.github.io/#prompts
-- **YouTube (@WorkflowTamizha):** https://www.youtube.com/@WorkflowTamizha
-- **Instagram (@workflowtamizha):** https://www.instagram.com/workflowtamizha
-- **Facebook:** https://www.facebook.com/workflowtamizha
-- **GitHub:** https://github.com/workflowtamizha
+Daily AI shortcut Tanglish-la: oru audience problem, oru ₹0 tool, 30 second-la screen-proof result, apram ready checklist. Free apps, free prompts, family-safety scam alerts — ellame ₹0.
 
-## 🚀 Projects & Focus
-- **A.K. Raman KDP Quality Gate** — Automated quality assurance and publishing workflow for KDP books.
-- **2-in-1 3D Interactive Portfolio** — Interactive 3D web experience, @WorkflowTamizha Free AI Prompts & A.K. Raman KDP Bookshelf.
+## 📺 Channels
+
+- **Workflow Tamizha** — daily AI/automation Shorts: [YouTube @WorkflowTamizha](https://www.youtube.com/@WorkflowTamizha) · [Instagram @workflowtamizha](https://www.instagram.com/workflowtamizha) · [Facebook](https://www.facebook.com/workflowtamizha)
+- **Epdi Work Aagudhu** — everyday things epdi work aagudhu, Tamil explainer: [YouTube @EpdiWorkAagudhu](https://www.youtube.com/@EpdiWorkAagudhu) · [Instagram @epdiworkaagudhu_](https://www.instagram.com/epdiworkaagudhu_)
+- **Website:** https://workflowtamizha.github.io/ — free prompts, latest videos, bookshelf
+
+## 📚 A.K. Raman — KDP Books
+
+11 books live on Amazon Kindle + paperback, published as **A.K. Raman**. Bookshelf: https://workflowtamizha.github.io/
+
+## 🆓 Free Apps & Tools (all ₹0, no login, no payments)
+
+| Project | What it does |
+|---|---|
+| [thottam-focus](https://github.com/workflowtamizha/thottam-focus) | Focus timer for iOS/Android — focus pannunga, thottam valarkalam |
+| [sappadu-story](https://github.com/workflowtamizha/sappadu-story) | Tamil home recipe book app with servings scaler + cook timer |
+| [selavu-diary](https://github.com/workflowtamizha/selavu-diary) | SwiftUI money diary — balance, budget, CSV export |
+| [tamizha-tasks](https://github.com/workflowtamizha/tamizha-tasks) | SwiftUI task manager — Today, Upcoming, Anytime, Someday |
+| [island-eyes](https://github.com/workflowtamizha/island-eyes) | Dynamic Island anime eyes for iPhone |
+| [zero-cost-shorts-engine](https://github.com/workflowtamizha/zero-cost-shorts-engine) | Python + PIL + FFmpeg vertical Shorts engine, ₹0 render |
+| [kdp-book-quality-gate](https://github.com/workflowtamizha/kdp-book-quality-gate) | KDP EPUB/paperback quality validator |
+| [workflowtamizha.github.io](https://github.com/workflowtamizha/workflowtamizha.github.io) | This website — 3D portfolio, free prompts, auto-synced video feed |
 
 ## 🛠️ Tech Stack
-- **Python**
-- **FFmpeg**
-- **Three.js**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat&logo=ffmpeg&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+
+## 📊 GitHub Stats
+
+![Workflow Tamizha GitHub stats](https://github-readme-stats.vercel.app/api?username=workflowtamizha&show_icons=true&hide_border=true)
+
+---
+
+Daily proof + free product + audience trust. Star ⭐ pannunga if a free tool helped you — adhu dhaan next free app-ku fuel.
+
+📧 workflowtamizha@gmail.com
