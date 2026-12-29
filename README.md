@@ -35,10 +35,6 @@ Daily AI shortcut Tanglish-la: oru audience problem, oru ₹0 tool, 30 second-la
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=three.js&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-## 📊 GitHub Stats
-
-![Workflow Tamizha GitHub stats](https://github-readme-stats.vercel.app/api?username=workflowtamizha&show_icons=true&hide_border=true)
-
 ---
 
 Daily proof + free product + audience trust. Star ⭐ pannunga if a free tool helped you — adhu dhaan next free app-ku fuel.
