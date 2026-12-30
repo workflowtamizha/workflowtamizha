@@ -1,14 +1,14 @@
 # 🏆 Workflow Tamizha — Achievements
 
-Collected milestones, updated as they land. Last updated: 2026-12-29.
+Collected milestones, updated as they land. Last updated: 2026-12-30.
 
 ## 📅 100-Day Challenge
-- **DAY 19/100 complete** on 2026-12-28 — daily proof, no missed publish system
+- **DAY 20/100 complete** on 2026-12-29 — daily proof, no missed publish system
 
 ## 🎬 Videos
-- **13 Main Videos (MV-001 to MV-013)** posted through 2026-12-28, MV-014 ready 2026-12-29
-- **5 Short Videos (SV-001 to SV-005)** posted through 2026-12-28, SV-006 ready 2026-12-29
-- **6 Epdi Work Aagudhu episodes ready** (EWA-001 to EWA-006), publishing daily 9:30 PM IST from 2026-12-29
+- **14 Main Videos (MV-001 to MV-014)** posted through 2026-12-29
+- **6 Short Videos (SV-001 to SV-006)** posted through 2026-12-29, SV-007 YouTube live 2026-12-30
+- **EWA-001 Sugar Mill posted** 2026-12-29 (YouTube + Instagram), publishing daily 9:30 PM IST
 - Every video passes a **PackCheck 100%** quality gate before publish
 
 ## 📺 Channels
@@ -24,7 +24,7 @@ Collected milestones, updated as they land. Last updated: 2026-12-29.
 - Thottam Focus · Sappadu Story · Selavu Diary · Tamizha Tasks · Island Eyes
 
 ## 🛠️ Tools & Website
-- [workflowtamizha.github.io](https://workflowtamizha.github.io/) live — DAY 19/100, feed auto-syncs every 6 hours (MV 13 / SV 5 / KDP 11)
+- [workflowtamizha.github.io](https://workflowtamizha.github.io/) live — DAY 20/100, feed auto-syncs every 6 hours (MV 14 / SV 6 / KDP 11)
 - PackCheck Tamizha · KDP Book Quality Gate · Zero-Cost Shorts Engine · StreamTor
 - **11 GitHub repos** under [@workflowtamizha](https://github.com/workflowtamizha)
 
