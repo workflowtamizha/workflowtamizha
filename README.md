@@ -2,12 +2,12 @@
 
 **Tanglish Creator OS — Problem → ₹0 Tool → 30 sec Result → Checklist**
 
-Daily AI shortcut Tanglish-la: oru audience problem, oru ₹0 tool, 30 second-la screen-proof result, apram ready checklist. Free apps, free prompts, family-safety scam alerts — ellame ₹0.
+Just a normal Tamil guy who likes AI shortcuts! Daily AI shortcut Tanglish-la: oru audience problem, oru ₹0 tool, 30 second-la screen-proof result, apram ready checklist. Free apps, free prompts, family-safety scam alerts — ellame ₹0.
 
 ## 📺 Channels
 
-- **Workflow Tamizha** — daily AI/automation Shorts: [YouTube @WorkflowTamizha](https://www.youtube.com/@WorkflowTamizha) · [Instagram @workflowtamizha](https://www.instagram.com/workflowtamizha) · [Facebook](https://www.facebook.com/workflowtamizha)
-- **Epdi Work Aagudhu** — everyday things epdi work aagudhu, Tamil explainer: [YouTube @EpdiWorkAagudhu](https://www.youtube.com/@EpdiWorkAagudhu) · [Instagram @epdiworkaagudhu_](https://www.instagram.com/epdiworkaagudhu_)
+- **Workflow Tamizha** 💚 (green WT) — daily AI/automation Shorts: [YouTube @WorkflowTamizha](https://www.youtube.com/@WorkflowTamizha) · [Instagram @workflowtamizha](https://www.instagram.com/workflowtamizha) · [Facebook](https://www.facebook.com/workflowtamizha)
+- **Epdi Work Aagudhu** 💚 (green EW) — just a normal Tamil guy who likes knowing how things work! Everyday things epdi work aagudhu, Tamil explainer: [YouTube @EpdiWorkAagudhu](https://www.youtube.com/@EpdiWorkAagudhu) · [Instagram @epdiworkaagudhu_](https://www.instagram.com/epdiworkaagudhu_)
 - **Website:** https://workflowtamizha.github.io/ — free prompts, latest videos, bookshelf
 
 ## 📚 A.K. Raman — KDP Books
@@ -31,10 +31,10 @@ Daily AI shortcut Tanglish-la: oru audience problem, oru ₹0 tool, 30 second-la
 
 | Milestone | Count |
 |---|---|
-| 📅 100-day challenge | **DAY 20/100 complete** (2026-12-29) |
-| 🎬 Main videos posted (MV) | **14** |
-| ⚡ Short videos posted (SV) | **6** (SV-007 YouTube live 2026-12-30) |
-| 🔬 Epdi Work Aagudhu episodes posted | **1** (EWA-001 Sugar Mill, 2026-12-29) |
+| 📅 100-day challenge | **DAY 23/100 complete** (2027-01-01) |
+| 🎬 Main videos posted (MV) | **17** |
+| ⚡ Short videos posted (SV) | **9** |
+| 🔬 Epdi Work Aagudhu episodes posted | **5** (EWA-005 Induction Stove, 2027-01-01) |
 | 📚 A.K. Raman KDP books live | **11** |
 | 📱 Free apps | **5** |
 | 🗂️ GitHub repos | **11** |
@@ -54,4 +54,4 @@ Full list: [ACHIEVEMENTS.md](ACHIEVEMENTS.md) — updated as milestones land.
 
 Daily proof + free product + audience trust. Star ⭐ pannunga if a free tool helped you — adhu dhaan next free app-ku fuel.
 
-📧 workflowtamizha@gmail.com
+📧 workflowtamizha@gmail.com — rendu channel-um (WT + EWA) indha ore mail-la
